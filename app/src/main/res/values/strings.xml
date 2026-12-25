@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MC2 Notte</string>
+    <string name="station_name">MC2 Gipsy Lounge</string>
+    <string name="station_meta">MP3 · 128 kbps · Auto-riconnessione</string>
+    <string name="subtitle">Solo Gipsy Lounge · Zero pubblicità app</string>
+</resources>
